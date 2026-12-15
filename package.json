@@ -49,7 +49,7 @@
     "tailwind-merge": "^3.7.1",
     "typescript": "^6.0.3",
     "vaul": "^1.1.2",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "scripts": {
     "build": "bb plugin build",
